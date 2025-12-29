@@ -16,7 +16,7 @@
         "babel-plugin-solidjs-jsx-source": "workspace:*",
         "vite": "^7.2.4",
         "vite-plugin-solid": "^2.11.10",
-        "vite-tsconfig-paths": "^5.1.4"
+        "vite-tsconfig-paths": "^6.0.3"
     },
     "repository": "https://github.com/y1j2x34/babel-plugin-solidjs-jsx-source.git",
     "dependencies": {

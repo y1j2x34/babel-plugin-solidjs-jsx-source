@@ -62,7 +62,7 @@
         "typescript": "^5.9.2",
         "typescript-eslint": "^8.47.0",
         "vite": "^7.2.4",
-        "vite-tsconfig-paths": "^5.1.4",
+        "vite-tsconfig-paths": "^6.0.3",
         "vitest": "^3.2.4",
         "whatwg-fetch": "^3.6.20"
     },
